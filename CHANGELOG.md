@@ -3,7 +3,7 @@
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
-## [1.1.0] 2025/10/08
+## [1.1.1] 2025/10/08
 ### Added
 - ベクトル出力に対応した関数を追加。
     - `mod()`
@@ -34,6 +34,6 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 
 
-[1.1.0]: https://github.com/r-delta-c/DeltaField-Shader-Commons/compare/1.0.0...1.1.0
+[1.1.1]: https://github.com/r-delta-c/DeltaField-Shader-Commons/compare/1.0.0...1.1.1
 [1.0.0]: https://github.com/r-delta-c/DeltaField-Shader-Commons/compare/0.2.0-exp.1...1.0.0
 [0.2.0-exp.1]: https://github.com/r-delta-c/DeltaField-Shader-Commons/compare/0.1.0-exp.1...0.2.0-exp.1

@@ -58,6 +58,6 @@ float4 EaseInvertInOutPow(float4 x, float p){
 float EasePowInOutBias(float x, float p){
     x = saturate(x);
     float r0 = 1.0-pow(1.0-x,abs(p+1.0));
-    float r1 = pow(x,abs(b-1.0));
+    float r1 = pow(x,abs(p-1.0));
     return p>0.0?r0:r1;
 }
