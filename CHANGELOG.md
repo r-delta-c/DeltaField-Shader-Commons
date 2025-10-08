@@ -3,6 +3,19 @@
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [1.1.0] 2025/10/08
+### Added
+- ベクトル出力に対応した関数を追加。
+    - `mod()`
+    - `triloop()`
+    - `EaseInOutPow()`
+    - `EaseInvertInOutPow()`
+
+### Changed
+- 関数のリネーム。
+    - `EaseInOutPowInverse()` -> `EaseInvertInOutPow()`
+- `EaseBias()`の計算式を変更。
+
 ## [1.0.0] 2025/07/06
 ### Changed
 - ビルボード描写を切り替える**Particle Billboard Mode(Feature)**`PropertyName: _DisableCustomBillboard`の名称を変更。<br>トグルの反転を想定挙動として取り扱います。
