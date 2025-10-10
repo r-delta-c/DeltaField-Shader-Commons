@@ -3,7 +3,7 @@
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
-## [1.1.1] 2025/10/08
+## [1.1.1] 2025/10/10
 ### Added
 - ベクトル出力に対応した関数を追加。
     - `mod()`
